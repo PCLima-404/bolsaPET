@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_0ea8c487b2fb6361eec2705a3eac6e87 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    <script src="https://cdn.jsdelivr.net/gh/python-visualization/folium@main/folium/templates/leaflet_heat.min.js"></script>
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_0ea8c487b2fb6361eec2705a3eac6e87" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_0ea8c487b2fb6361eec2705a3eac6e87 = L.map(
+                "map_0ea8c487b2fb6361eec2705a3eac6e87",
+                {
+                    center: [-14.868, -40.847],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 14,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_580772b5b1c73957f315a0a4493e202c = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_580772b5b1c73957f315a0a4493e202c.addTo(map_0ea8c487b2fb6361eec2705a3eac6e87);
+        
+    
+            var feature_group_e44666c9343b424133073e001bf05e3c = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var marker_88522c10dfd6bd7c3c3782ec278119a7 = L.marker(
+                [-14.8368, -40.8393],
+                {
+}
+            ).addTo(feature_group_e44666c9343b424133073e001bf05e3c);
+        
+    
+            var icon_064b37dde0a1e85fd180e65b85b2747e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "medkit",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_64a8d30364abc9faf2a8f55074dccd51 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_8bea147e525d2b76af596c681d6433cd = $(`<div id="html_8bea147e525d2b76af596c681d6433cd" style="width: 100.0%; height: 100.0%;">     <b>Policlínica Dr. Ademário Silva Santos</b><br>     Telefone: (77) 9999-0001<br>     Endereço: Rua A, 123<br>     Horário: 08:00 - 17:00<br>     </div>`)[0];
+                popup_64a8d30364abc9faf2a8f55074dccd51.setContent(html_8bea147e525d2b76af596c681d6433cd);
+            
+        
+
+        marker_88522c10dfd6bd7c3c3782ec278119a7.bindPopup(popup_64a8d30364abc9faf2a8f55074dccd51)
+        ;
+
+        
+    
+    
+            marker_88522c10dfd6bd7c3c3782ec278119a7.bindTooltip(
+                `<div>
+                     Policlínica Dr. Ademário Silva Santos
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_88522c10dfd6bd7c3c3782ec278119a7.setIcon(icon_064b37dde0a1e85fd180e65b85b2747e);
+            
+    
+            var marker_ef3d844040804a8ee301221a8da99ba7 = L.marker(
+                [-14.873, -40.85597],
+                {
+}
+            ).addTo(feature_group_e44666c9343b424133073e001bf05e3c);
+        
+    
+            var icon_b7717fa4d08c99921d22ad904de6b07c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "medkit",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_537b3cea0ce78357b6da54a7ce601ce9 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_e99176db558f4701c5a9782d78f07893 = $(`<div id="html_e99176db558f4701c5a9782d78f07893" style="width: 100.0%; height: 100.0%;">     <b>Centro de Saúde Dr. João Melo Filho</b><br>     Telefone: (77) 9999-0002<br>     Endereço: Rua B, 456<br>     Horário: 07:30 - 16:30<br>     </div>`)[0];
+                popup_537b3cea0ce78357b6da54a7ce601ce9.setContent(html_e99176db558f4701c5a9782d78f07893);
+            
+        
+
+        marker_ef3d844040804a8ee301221a8da99ba7.bindPopup(popup_537b3cea0ce78357b6da54a7ce601ce9)
+        ;
+
+        
+    
+    
+            marker_ef3d844040804a8ee301221a8da99ba7.bindTooltip(
+                `<div>
+                     Centro de Saúde Dr. João Melo Filho
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_ef3d844040804a8ee301221a8da99ba7.setIcon(icon_b7717fa4d08c99921d22ad904de6b07c);
+            
+    
+            var marker_7c62b5f3db13ccb92adb0e1379f39bc7 = L.marker(
+                [-14.873, -40.85597],
+                {
+}
+            ).addTo(feature_group_e44666c9343b424133073e001bf05e3c);
+        
+    
+            var icon_dc2f863631ed72b36f8626984e14ae2a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "medkit",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_53743c47c23cad33d2ec2503a3564e0c = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_08c01add4b13a776cf29bd31cb3959ad = $(`<div id="html_08c01add4b13a776cf29bd31cb3959ad" style="width: 100.0%; height: 100.0%;">     <b>Policlínica Dr. Ademário Silva Santos 2</b><br>     Telefone: (77) 9999-0003<br>     Endereço: Rua C, 789<br>     Horário: 08:00 - 18:00<br>     </div>`)[0];
+                popup_53743c47c23cad33d2ec2503a3564e0c.setContent(html_08c01add4b13a776cf29bd31cb3959ad);
+            
+        
+
+        marker_7c62b5f3db13ccb92adb0e1379f39bc7.bindPopup(popup_53743c47c23cad33d2ec2503a3564e0c)
+        ;
+
+        
+    
+    
+            marker_7c62b5f3db13ccb92adb0e1379f39bc7.bindTooltip(
+                `<div>
+                     Policlínica Dr. Ademário Silva Santos 2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_7c62b5f3db13ccb92adb0e1379f39bc7.setIcon(icon_dc2f863631ed72b36f8626984e14ae2a);
+            
+    
+            var marker_2c6e8d20d13bd2429d5268b74d0a9cd4 = L.marker(
+                [-14.8665, -40.8398],
+                {
+}
+            ).addTo(feature_group_e44666c9343b424133073e001bf05e3c);
+        
+    
+            var icon_227eef397c08841197a4955e4b1798de = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "medkit",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2809e47130bdd7ca3ee1fdb5f4a8af00 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_4faacc70d72e84efa8245af5b177a8a8 = $(`<div id="html_4faacc70d72e84efa8245af5b177a8a8" style="width: 100.0%; height: 100.0%;">     <b>Unidade de Saúde Morada dos Pássaros</b><br>     Telefone: (77) 9999-0004<br>     Endereço: Rua D, 321<br>     Horário: 08:00 - 17:00<br>     </div>`)[0];
+                popup_2809e47130bdd7ca3ee1fdb5f4a8af00.setContent(html_4faacc70d72e84efa8245af5b177a8a8);
+            
+        
+
+        marker_2c6e8d20d13bd2429d5268b74d0a9cd4.bindPopup(popup_2809e47130bdd7ca3ee1fdb5f4a8af00)
+        ;
+
+        
+    
+    
+            marker_2c6e8d20d13bd2429d5268b74d0a9cd4.bindTooltip(
+                `<div>
+                     Unidade de Saúde Morada dos Pássaros
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_2c6e8d20d13bd2429d5268b74d0a9cd4.setIcon(icon_227eef397c08841197a4955e4b1798de);
+            
+    
+            var marker_238483e56a18de0d76123587276f61bc = L.marker(
+                [-14.869, -40.858],
+                {
+}
+            ).addTo(feature_group_e44666c9343b424133073e001bf05e3c);
+        
+    
+            var icon_5d9c5e47ec8645f6aa4149682e5c2f41 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "medkit",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5264f005941669dbefd2819199a56237 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_309a919b37b64bd793b072e314322437 = $(`<div id="html_309a919b37b64bd793b072e314322437" style="width: 100.0%; height: 100.0%;">     <b>Unidade de Saúde Nova Cidade</b><br>     Telefone: (77) 9999-0005<br>     Endereço: Rua E, 654<br>     Horário: 08:00 - 17:00<br>     </div>`)[0];
+                popup_5264f005941669dbefd2819199a56237.setContent(html_309a919b37b64bd793b072e314322437);
+            
+        
+
+        marker_238483e56a18de0d76123587276f61bc.bindPopup(popup_5264f005941669dbefd2819199a56237)
+        ;
+
+        
+    
+    
+            marker_238483e56a18de0d76123587276f61bc.bindTooltip(
+                `<div>
+                     Unidade de Saúde Nova Cidade
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_238483e56a18de0d76123587276f61bc.setIcon(icon_5d9c5e47ec8645f6aa4149682e5c2f41);
+            
+    
+            var marker_0946d34eb05ab560e3b3712c17966715 = L.marker(
+                [-14.8605, -40.8455],
+                {
+}
+            ).addTo(feature_group_e44666c9343b424133073e001bf05e3c);
+        
+    
+            var icon_962ab64c7f7c8c2283ba1090be344168 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "medkit",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_63fa5cb77143ed18408cc2d27a661787 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_a4af1f6db8f3a9f43714ae0ac4218cab = $(`<div id="html_a4af1f6db8f3a9f43714ae0ac4218cab" style="width: 100.0%; height: 100.0%;">     <b>Unidade de Saúde Nestor Guimarães</b><br>     Telefone: (77) 9999-0006<br>     Endereço: Rua F, 987<br>     Horário: 08:00 - 17:00<br>     </div>`)[0];
+                popup_63fa5cb77143ed18408cc2d27a661787.setContent(html_a4af1f6db8f3a9f43714ae0ac4218cab);
+            
+        
+
+        marker_0946d34eb05ab560e3b3712c17966715.bindPopup(popup_63fa5cb77143ed18408cc2d27a661787)
+        ;
+
+        
+    
+    
+            marker_0946d34eb05ab560e3b3712c17966715.bindTooltip(
+                `<div>
+                     Unidade de Saúde Nestor Guimarães
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_0946d34eb05ab560e3b3712c17966715.setIcon(icon_962ab64c7f7c8c2283ba1090be344168);
+            
+    
+            feature_group_e44666c9343b424133073e001bf05e3c.addTo(map_0ea8c487b2fb6361eec2705a3eac6e87);
+        
+    
+            var feature_group_ea61c0b0869752200bf00ac1b2edd918 = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var heat_map_7fc31a2c00dff25a06c482940525f6e1 = L.heatLayer(
+                [[-14.8368, -40.8393, 1.0], [-14.873, -40.85597, 0.8], [-14.873, -40.85597, 0.95], [-14.8665, -40.8398, 0.6], [-14.869, -40.858, 0.5], [-14.8605, -40.8455, 0.55]],
+                {
+  "minOpacity": 0.5,
+  "maxZoom": 18,
+  "radius": 25,
+  "blur": 15,
+  "gradient": {
+  0.2: "red",
+  0.5: "orange",
+  1.0: "darkred",
+},
+}
+            );
+        
+    
+            heat_map_7fc31a2c00dff25a06c482940525f6e1.addTo(feature_group_ea61c0b0869752200bf00ac1b2edd918);
+        
+    
+            var layer_control_4f8399c40bc0c73614adcf00dd775c3b_layers = {
+                base_layers : {
+                    "openstreetmap" : tile_layer_580772b5b1c73957f315a0a4493e202c,
+                },
+                overlays :  {
+                    "Pontos de Refer\u00eancia" : feature_group_e44666c9343b424133073e001bf05e3c,
+                    "Mapa de Calor" : feature_group_ea61c0b0869752200bf00ac1b2edd918,
+                },
+            };
+            let layer_control_4f8399c40bc0c73614adcf00dd775c3b = L.control.layers(
+                layer_control_4f8399c40bc0c73614adcf00dd775c3b_layers.base_layers,
+                layer_control_4f8399c40bc0c73614adcf00dd775c3b_layers.overlays,
+                {
+  "position": "topright",
+  "collapsed": true,
+  "autoZIndex": true,
+}
+            ).addTo(map_0ea8c487b2fb6361eec2705a3eac6e87);
+
+        
+</script>
+</html>
